@@ -1,8 +1,8 @@
 spring:
   datasource:
     url: jdbc:postgresql://localhost:5432/tradeflow
-    username: postgres
-    password: Mypassw0rd2025
+    username: tradeflow
+    password: tradeflow
   jpa:
     show-sql: true
 
