@@ -17,8 +17,8 @@ jobs:
         image: postgres:16-alpine
         env:
           POSTGRES_DB: tradeflow
-          POSTGRES_USER: postgress
-          POSTGRES_PASSWORD: Mypassw0rd2025
+          POSTGRES_USER: tradeflow
+          POSTGRES_PASSWORD: tradeflow
         ports:
           - 5432:5432
         options: >-
