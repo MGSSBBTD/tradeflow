@@ -86,11 +86,11 @@ public class Dossier {
     /** Seul moyen de changer le statut : la règle métier est appliquée ici, nulle part ailleurs. */
     public void changerStatut(StatutDossier cible, String commentaire) {
         if (!statut.peutPasserA(cible)) {
-            throw new IllegalStateException("Transition interdite : " + statut + " -> " + cible);
+                        throw new TransitionInterditeException("Transition interdite : " + statut + " -> " + cible);
         }
         if (cible == StatutDossier.REJETE) {
             if (commentaire == null || commentaire.isBlank()) {
-                throw new IllegalArgumentException("Le motif de rejet est obligatoire");
+             throw new MotifRejetObligatoireException();
             }
             this.motifRejet = commentaire;
         }

@@ -1,0 +1,1 @@
+CREATE SEQUENCE dossier_reference_seq START 1;
